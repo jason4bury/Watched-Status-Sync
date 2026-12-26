@@ -1,0 +1,22 @@
+{
+  "AppName": "Watched Status Sync",
+  "Slug": "Watched-Status-Sync",
+  "EntryScript": "src\\Watched-Status-Sync.ps1",
+  "Icon": "assets\\Watched-Status-Sync.ico",
+  "Side": "Home",
+  "Description": "PowerShell/WPF tool for keeping watched and part-watched status the same across Plex, Emby and Jellyfin",
+  "RequireAdmin": false,
+  "Release": {
+    "Files": {
+      "Watched-Status-Sync.ps1": "src\\Watched-Status-Sync.ps1",
+      "New-WatchedStatusSyncShortcut.ps1": "src\\New-WatchedStatusSyncShortcut.ps1",
+      "Watched Status Sync.cmd": "release\\Watched Status Sync.cmd",
+      "assets\\Watched-Status-Sync.ico": "assets\\Watched-Status-Sync.ico",
+      "assets\\Watched-Status-Sync.png": "assets\\Watched-Status-Sync.png",
+      "README.md": "README.md",
+      "CHANGELOG.md": "CHANGELOG.md",
+      "LICENSE": "LICENSE"
+    },
+    "Shortcut": "New-WatchedStatusSyncShortcut.ps1"
+  }
+}
